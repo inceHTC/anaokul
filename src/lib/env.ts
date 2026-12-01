@@ -11,8 +11,23 @@ const schema = z.object({
   CONTACT_TO_EMAIL: z.email().default("merhaba@ornek.com"),
 });
 
+/**
+ * Site adresi: açıkça verilmişse o; yoksa Vercel'in verdiği alan adı
+ * (production'da kalıcı alan adı, önizlemelerde dağıtım adresi); o da yoksa
+ * yerel geliştirme adresi. Böylece canonical, sitemap ve OG adresleri
+ * Vercel'de ek ayar gerektirmeden doğru olur.
+ */
+function siteUrl(): string | undefined {
+  if (process.env.NEXT_PUBLIC_SITE_URL) return process.env.NEXT_PUBLIC_SITE_URL;
+  const vercelHost =
+    process.env.VERCEL_ENV === "production"
+      ? process.env.VERCEL_PROJECT_PRODUCTION_URL
+      : process.env.VERCEL_URL;
+  return vercelHost ? `https://${vercelHost}` : undefined;
+}
+
 const parsed = schema.safeParse({
-  NEXT_PUBLIC_SITE_URL: process.env.NEXT_PUBLIC_SITE_URL || undefined,
+  NEXT_PUBLIC_SITE_URL: siteUrl(),
   RESEND_API_KEY: process.env.RESEND_API_KEY,
   CONTACT_TO_EMAIL: process.env.CONTACT_TO_EMAIL || undefined,
 });
