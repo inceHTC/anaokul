@@ -1,0 +1,522 @@
+{
+  "meta": {
+    "siteName": "İlke Anaokulu",
+    "titleTemplate": "%s · İlke Anaokulu",
+    "defaultTitle": "İlke Anaokulu · 2–6 yaş için oyunla öğrenen bir okul",
+    "description": "İlke Anaokulu, 24–72 ay arası çocuklar için proje tabanlı, iki dilli bir okul öncesi programı sunar. Ön kayıt formunu doldurun, sizi okulu gezmeye davet edelim."
+  },
+  "common": {
+    "skipToContent": "İçeriğe geç",
+    "brandName": "İlke",
+    "brandSuffix": "Anaokulu",
+    "homeLabel": "İlke Anaokulu ana sayfa"
+  },
+  "nav": {
+    "label": "Ana menü",
+    "programs": "Programlar",
+    "approach": "Eğitim Modeli",
+    "team": "Kadro",
+    "gallery": "Galeri",
+    "blog": "Blog",
+    "contact": "İletişim",
+    "enrol": "Ön Kayıt",
+    "openMenu": "Menüyü aç",
+    "closeMenu": "Menüyü kapat"
+  },
+  "locale": {
+    "label": "Dil",
+    "switchTo": {
+      "tr": "Türkçe sürüme geç",
+      "en": "Switch to English"
+    },
+    "tr": "TR",
+    "en": "EN"
+  },
+  "gallery": {
+    "categories": {
+      "art": "Sanat atölyesi",
+      "music": "Müzik",
+      "play": "Oyun",
+      "kitchen": "Mutfak",
+      "garden": "Bahçe",
+      "nature": "Doğa"
+    }
+  },
+  "footer": {
+    "photoCredits": "Fotoğraflar: Wikimedia Commons, açık lisanslı (CC BY, CC BY-SA, CC0). Yazarlar:",
+    "tagline": "Merakın acele ettirilmediği, her sorunun ciddiye alındığı küçük bir okul.",
+    "visitTitle": "Bizi ziyaret edin",
+    "address": "Örnek Mahallesi, Örnek Sokak No: 1, İstanbul",
+    "hoursTitle": "Saatler",
+    "hours": "Hafta içi 08.00–18.00",
+    "hoursNote": "Okul gezileri randevu ile",
+    "contactTitle": "Bize ulaşın",
+    "email": "merhaba@ornek.com",
+    "phone": "0 (5XX) XXX XX XX",
+    "sitemapTitle": "Sayfalar",
+    "demoNote": "Bu site bir portfolyo çalışmasıdır. İlke Anaokulu kurgusal bir markadır; ad, adres ve iletişim bilgileri örnektir.",
+    "copyright": "© {year} İlke Anaokulu"
+  },
+  "home": {
+    "hero": {
+      "label": "Öne çıkanlar",
+      "slides": {
+        "enrol": {
+          "eyebrow": "2026–2027 ön kayıtları açık",
+          "title": "Oyunla öğrenen, soru sormaktan çekinmeyen çocuklar için bir anaokulu.",
+          "lead": "24–72 ay için proje tabanlı günler, İngilizcenin oyunla girdiği sınıflar ve her çocuğu adıyla tanıyan öğretmenler.",
+          "primary": "Ön kayıt yapın",
+          "secondary": "Programları inceleyin",
+          "imageAlt": "Yeşil halıda daire olup oturmuş çocukların ortada buluşan, zafer işareti yapan elleri.",
+          "slogan": "Küçük eller, kocaman dostluklar."
+        },
+        "summer": {
+          "eyebrow": "Yaz Kampı · Temmuz–Ağustos",
+          "title": "Dört hafta kum, su ve bol bol açık hava.",
+          "lead": "3–6 yaş için yaz kampımız başka okullardan gelen çocuklara da açık. Her dönem dört hafta sürüyor ve gruplar küçük tutuluyor.",
+          "primary": "Yaz kampını inceleyin",
+          "imageAlt": "Su kenarında, kumda kova ve kürekle oynayan şapkalı iki çocuk.",
+          "slogan": "Kumda kale, suda keşif, güneşte kahkaha."
+        },
+        "visit": {
+          "eyebrow": "Okul gezisi · Hafta içi her gün",
+          "title": "Atölyeleri, bahçeyi ve sınıfları yerinde görün.",
+          "lead": "Gezi yaklaşık 40 dakika sürüyor. Çocuğunuzu da getirin; boyalar onun için de hazır.",
+          "primary": "Gezi için yazın",
+          "imageAlt": "Duvardaki rakam ve alfabe posterlerine bakan, sırtı dönük bir çocuk.",
+          "slogan": "Harfler oyuna, rakamlar şarkıya dönüşür."
+        }
+      },
+      "controls": {
+        "prev": "Önceki slayt",
+        "next": "Sonraki slayt",
+        "pause": "Otomatik geçişi durdur",
+        "play": "Otomatik geçişi başlat",
+        "goTo": "{n}. slayta git",
+        "position": "{n} / {total}"
+      },
+      "factsLabel": "Kısaca okulumuz",
+      "facts": {
+        "class": {
+          "value": "10",
+          "label": "sınıf başına en fazla çocuk"
+        },
+        "teachers": {
+          "value": "2",
+          "label": "öğretmen her sınıfta"
+        },
+        "hours": {
+          "value": "07.30–18.30",
+          "label": "hafta içi açığız"
+        }
+      },
+      "illustrationAlt": "Yeşil tepelerin arasında kırmızı çatılı küçük bir okul binası, yanında bir ağaç ve gökyüzünde uçan bir uçurtma."
+    },
+    "principles": {
+      "title": "Üç ilkemiz",
+      "intro": "Adımızı boşuna seçmedik. Gün içinde bir karar vermemiz gerektiğinde bu üçüne bakıyoruz.",
+      "items": {
+        "play": {
+          "title": "Önce oyun",
+          "text": "Saymayı, sırasını beklemeyi, bir fikri savunmayı oyunun içinde öğreniyorlar. Masa başı çalışma kısa ve ancak çocuk hazır olduğunda."
+        },
+        "questions": {
+          "title": "Her soru ciddi",
+          "text": "\"Kar neden beyaz?\" sorusu bir haftalık projeye dönüşebilir. Hangi sorunun peşine düşüleceğine çocuklar karar verir."
+        },
+        "family": {
+          "title": "Aileyle aynı sayfada",
+          "text": "Her cuma haftanın fotoğraflı özetini gönderiyoruz. Ayda bir de öğretmenle yüz yüze, acele etmeden konuşuyorsunuz."
+        }
+      },
+      "eyebrow": "Neden İlke?"
+    },
+    "programs": {
+      "title": "Yaşa göre üç program",
+      "intro": "Gruplar aya göre ayrılır; bir üst gruba geçiş için takvime değil, çocuğun hazır olmasına bakarız.",
+      "seasonal": "Dönemlik",
+      "more": "{program} programını inceleyin",
+      "all": "Tüm programlar",
+      "eyebrow": "Programlarımız"
+    },
+    "method": {
+      "title": "Bir proje nasıl doğar?",
+      "intro": "Eğitim modelimiz proje tabanlı. Bir proje üç ila beş hafta sürer ve hep aynı dört adımdan geçer.",
+      "steps": {
+        "wonder": {
+          "title": "Merak",
+          "text": "Bahçede bir salyangoz, yağmurlu bir sabah, sınıfa gelen bir kitap. Başlangıç çoğu zaman bir tesadüf."
+        },
+        "question": {
+          "title": "Soru",
+          "text": "Öğretmen çocukların sorularını toplayıp duvara asar. Hangisinin peşine düşüleceğini sınıf birlikte seçer."
+        },
+        "explore": {
+          "title": "Keşif",
+          "text": "Deneyler, kısa geziler, mesleğini anlatmaya gelen bir veli, defter dolusu çizim. Her çocuk kendi yolunu bulur."
+        },
+        "share": {
+          "title": "Paylaşım",
+          "text": "Proje küçük bir sergiyle biter. Aileler davetlidir; anlatanlar ise çocuklardır."
+        }
+      },
+      "language": "Günün bir bölümü İngilizce geçer. Ders gibi değil; şarkılar, oyunlar ve el yıkama, toplanma gibi günlük rutinlerle.",
+      "languageTitle": "Dil programı",
+      "more": "Eğitim modelini okuyun",
+      "eyebrow": "Eğitim modeli"
+    },
+    "gallery": {
+      "title": "Okulda bir hafta",
+      "intro": "Atölyeden bahçeye, müzik köşesinden mutfağa: sınıflarımızda bir haftanın içinden kareler.",
+      "label": "Faaliyet fotoğrafları",
+      "prev": "Önceki fotoğraflar",
+      "next": "Sonraki fotoğraflar",
+      "all": "Galerinin tamamını görün",
+      "eyebrow": "Okuldan kareler"
+    },
+    "testimonials": {
+      "title": "Velilerden notlar",
+      "intro": "Cuma özetlerine gelen yanıtlardan birkaçı, izinleriyle.",
+      "eyebrow": "Veliler anlatıyor"
+    },
+    "cta": {
+      "title": "Karar vermeden önce okulu gezin.",
+      "text": "Hafta içi her gün randevuyla okul gezisi yapıyoruz. Gezi yaklaşık 40 dakika sürüyor; çocuğunuzu da getirebilirsiniz.",
+      "primary": "Ön kayıt yapın",
+      "secondary": "Gezi için yazın"
+    },
+    "blog": {
+      "title": "Sınıftan notlar",
+      "intro": "Öğretmenlerimizin kaleminden kısa yazılar.",
+      "all": "Tüm yazılar",
+      "eyebrow": "Blogdan"
+    }
+  },
+  "breadcrumb": {
+    "label": "Sayfa konumu",
+    "home": "Ana sayfa"
+  },
+  "programsPage": {
+    "metaTitle": "Programlar",
+    "metaDescription": "24–36 ay Oyun Grubu, 36–72 ay Anaokulu ve 3–6 yaş Yaz Kampı: yaş gruplarına göre programlarımızı, saatleri ve sınıf mevcutlarını karşılaştırın.",
+    "eyebrow": "Programlar",
+    "title": "Her yaşa kendi ritmi.",
+    "intro": "Üç programımız da aynı ilkelerle ilerliyor; değişen, günün uzunluğu, grubun büyüklüğü ve oyunun içine ne kadar proje girdiği.",
+    "compareTitle": "Programları karşılaştırın",
+    "compareIntro": "Kısa bir bakış. Ayrıntılar her programın kendi sayfasında.",
+    "compareCaption": "Programların yaş, saat, grup ve dil karşılaştırması",
+    "rows": {
+      "age": "Yaş",
+      "hours": "Saatler",
+      "group": "Grup",
+      "teachers": "Öğretmen",
+      "english": "İngilizce",
+      "meals": "Öğünler",
+      "start": "Başlangıç"
+    },
+    "detail": {
+      "factsLabel": "Program bilgileri",
+      "facts": {
+        "age": "Yaş",
+        "hours": "Saatler",
+        "group": "Grup",
+        "teachers": "Öğretmen",
+        "start": "Başlangıç"
+      },
+      "scheduleTitle": "Bir gün nasıl geçer?",
+      "scheduleIntro": "Saatler esnek; çocuklar bir işe dalmışsa zil çalmaz.",
+      "outcomesTitle": "Yıl sonunda neler değişir?",
+      "faqTitle": "Sık sorulanlar",
+      "ctaTitle": "{program} için ön kayıt bırakın.",
+      "ctaText": "Formu doldurmanız bir taahhüt değil. Sizi arayıp okul gezisi için uygun bir gün buluyoruz.",
+      "ctaPrimary": "Ön kayıt yapın",
+      "ctaSecondary": "Soru sorun",
+      "otherTitle": "Diğer programlar"
+    }
+  },
+  "approachPage": {
+    "metaTitle": "Eğitim Modeli",
+    "metaDescription": "Proje tabanlı öğrenme, iki dilli günler ve aileyle düzenli iletişim: İlke Anaokulu'nda bir projenin sorudan sergiye nasıl ilerlediğini okuyun.",
+    "eyebrow": "Eğitim modeli",
+    "title": "Bir soruyla başlar, bir sergiyle biter.",
+    "intro": "Programımız proje tabanlı. Konuları biz seçmiyoruz; çocukların merak ettiği bir şeyi birkaç hafta boyunca birlikte araştırıyoruz. Harfler, sayılar ve yeni kelimeler bu araştırmanın içinde, gerektiği anda geliyor.",
+    "whyTitle": "Neden proje?",
+    "whyText": {
+      "p1": "Dört yaşında bir çocuk, ilgisini çeken bir şey için şaşırtıcı uzunlukta odaklanabilir. Proje tabanlı öğrenme bu odağı ciddiye alır: çocuk kendi sorusunun cevabını ararken saymayı, karşılaştırmayı, çizmeyi ve anlatmayı zaten kullanmak zorundadır.",
+      "p2": "Öğretmenin işi cevap vermek değil, araştırmayı mümkün kılmaktır: doğru malzemeyi masaya koymak, bir soruyla düşünceyi bir adım ileri taşımak, çocukların fikirlerini kaydetmek."
+    },
+    "caseTitle": "Örnek bir proje: Salyangozlar nasıl uyur?",
+    "caseIntro": "Geçen ekim, Anaokulu sınıfının dört haftalık projesi. Her adımda gerçekte ne olduğunu yazdık.",
+    "caseLabel": "Bu projede",
+    "steps": {
+      "wonder": {
+        "title": "Merak",
+        "text": "Başlangıç planlanmaz. Bir çocuğun getirdiği nesne, bahçede bir keşif, bir kitap. Öğretmen o anı fark eder ve sınıfa geri getirir.",
+        "example": "Yağmurlu bir sabah bahçede duvara yapışmış bir salyangoz bulundu. Öğle yemeğinde konu hâlâ salyangozdu."
+      },
+      "question": {
+        "title": "Soru",
+        "text": "Çocukların soruları olduğu gibi yazılır ve duvara asılır. Sınıf birlikte hangisinin peşine düşeceğini seçer.",
+        "example": "On bir soru toplandı. Oylamayı \"Salyangozlar nasıl uyur, kabuklarının içinde mi?\" kazandı."
+      },
+      "explore": {
+        "title": "Keşif",
+        "text": "Gözlem, deney, gezi, bir uzmanla görüşme. Her çocuk araştırmaya kendi yolundan girer: kimi çizer, kimi ölçer, kimi inşa eder.",
+        "example": "İki salyangoz bir haftalığına sınıfa misafir oldu. Çocuklar sabah ve öğleden sonra ne yaptıklarını çizdi; biyolog bir veli salyangozların kış uykusunu anlattı."
+      },
+      "share": {
+        "title": "Paylaşım",
+        "text": "Proje bir sergiyle biter. Aileler davetlidir, anlatıcılar çocuklardır. Sergi hazırlamak da öğrenmenin bir parçasıdır.",
+        "example": "Sergide çizimler, bir \"salyangoz uyku takvimi\" ve kilden kabuklar vardı. Salyangozlar törenle bahçeye geri bırakıldı."
+      }
+    },
+    "languageTitle": "Dil programı",
+    "languageText": "Günün yaklaşık iki saati İngilizce geçiyor. İngilizce ayrı bir ders değil; sınıftaki ikinci öğretmenin konuştuğu dil.",
+    "languagePoints": {
+      "routine": {
+        "title": "Rutinlerle",
+        "text": "El yıkama, toplanma, masa kurma. Her gün tekrar eden işler, kelimeleri kendiliğinden yerleştirir."
+      },
+      "play": {
+        "title": "Oyunla",
+        "text": "Şarkılar, parmak oyunları, rol yapma. Çocuk anlamadan önce katılır, katılarak anlar."
+      },
+      "project": {
+        "title": "Projenin içinde",
+        "text": "Projeler iki dilde ilerler. \"Snail\" kelimesini öğrenmek için bir salyangozun yanında olmak yeter."
+      }
+    },
+    "teacherTitle": "Öğretmenin rolü",
+    "teacherPoints": {
+      "observe": {
+        "title": "Gözlemler",
+        "text": "Kim neyle ilgileniyor, kim nerede zorlanıyor; her gün kısa notlar alınır."
+      },
+      "prepare": {
+        "title": "Ortamı hazırlar",
+        "text": "Doğru malzeme doğru anda masada olduğunda, çocuk yönlendirmeye ihtiyaç duymaz."
+      },
+      "ask": {
+        "title": "Soru sorar",
+        "text": "\"Sence neden?\" ve \"Nasıl anlayabiliriz?\" cevaptan daha çok işe yarar."
+      }
+    },
+    "familyTitle": "Aileyle iletişim",
+    "familyIntro": "Çocuğunuzun gününü tahmin etmek zorunda kalmamanız için.",
+    "familyPoints": {
+      "friday": {
+        "title": "Cuma özeti",
+        "text": "Her hafta sınıfın projesinden fotoğraflı kısa bir yazı."
+      },
+      "portfolio": {
+        "title": "Gelişim dosyası",
+        "text": "Çizimler, öğretmen notları ve fotoğraflarla dönem boyunca dolan bir klasör."
+      },
+      "meeting": {
+        "title": "Yüz yüze görüşme",
+        "text": "Ayda bir, öğretmenle yarım saatlik sakin bir görüşme."
+      }
+    }
+  },
+  "teamPage": {
+    "metaTitle": "Kadro",
+    "metaDescription": "İlke Anaokulu'nun öğretmenleri, atölye eğitmenleri ve mutfak ekibiyle tanışın. Her sınıfta iki öğretmen, her çocuğu adıyla tanıyan bir ekip.",
+    "eyebrow": "Kadro",
+    "title": "Çocuğunuzu adıyla tanıyan insanlar.",
+    "intro": "Küçük bir okuluz ve bunu bilerek seçtik. Sabah kapıdaki yüz, öğlen yemeği yapan el ve akşam vedalaşan öğretmen her gün aynı kişiler.",
+    "factsLabel": "Ekip hakkında",
+    "facts": {
+      "team": {
+        "value": "8",
+        "label": "kişilik ekip"
+      },
+      "ratio": {
+        "value": "2",
+        "label": "öğretmen her sınıfta"
+      },
+      "training": {
+        "value": "40 saat",
+        "label": "yıllık mesleki gelişim, kişi başı"
+      }
+    },
+    "since": "Ekipte: {year}",
+    "listLabel": "Ekip üyeleri"
+  },
+  "galleryPage": {
+    "metaTitle": "Galeri",
+    "metaDescription": "Sanat atölyesi, müzik, mutfak, bahçe ve doğa: İlke Anaokulu'nda bir haftanın içinden fotoğraflar.",
+    "eyebrow": "Galeri",
+    "title": "Okulda bir hafta, kare kare.",
+    "intro": "Atölye masasından bahçedeki kum havuzuna kadar günlerimizden kareler. Bir kategori seçin ya da hepsine göz atın.",
+    "filterLabel": "Kategoriye göre süz",
+    "all": "Tümü",
+    "count": "{count} fotoğraf",
+    "open": "Büyüt: {alt}",
+    "lightbox": {
+      "label": "Fotoğraf görüntüleyici",
+      "close": "Kapat",
+      "prev": "Önceki fotoğraf",
+      "next": "Sonraki fotoğraf",
+      "position": "{n} / {total}",
+      "credit": "Fotoğraf: {author} · {licence}"
+    }
+  },
+  "blog": {
+    "tags": {
+      "uyum": "Uyum",
+      "aile": "Aile",
+      "proje": "Proje",
+      "dil": "Dil",
+      "beslenme": "Beslenme",
+      "oyun": "Oyun",
+      "doga": "Doğa"
+    },
+    "readingTime": "{minutes} dk okuma"
+  },
+  "blogPage": {
+    "metaTitle": "Blog",
+    "metaDescription": "Uyum süreci, iki dillilik, projeler ve evde soru sormak üzerine öğretmenlerimizden kısa yazılar.",
+    "eyebrow": "Blog",
+    "title": "Sınıftan notlar.",
+    "intro": "Öğretmenlerimizin sınıfta gördükleri, velilerin en çok sorduğu sorular ve projelerden kalanlar. Kısa yazılar, sakin bir okuma için.",
+    "filterLabel": "Etikete göre süz",
+    "all": "Tümü",
+    "empty": "Bu etikette henüz yazı yok.",
+    "pagination": {
+      "label": "Sayfalar",
+      "prev": "Önceki sayfa",
+      "next": "Sonraki sayfa",
+      "page": "{n}. sayfa"
+    }
+  },
+  "post": {
+    "back": "Tüm yazılar",
+    "published": "Yayın",
+    "updated": "Güncelleme",
+    "tagsLabel": "Etiketler",
+    "relatedTitle": "Bunları da okuyabilirsiniz",
+    "fallbackNote": "Bu yazı henüz Türkçeye çevrilmedi; aslını okuyorsunuz."
+  },
+  "forms": {
+    "required": "zorunlu",
+    "optional": "isteğe bağlı",
+    "honeypot": "Bu alanı boş bırakın",
+    "errors": {
+      "nameShort": "Adınızı en az iki harfle yazın.",
+      "nameLong": "Ad en fazla 80 karakter olabilir.",
+      "emailInvalid": "Geçerli bir e-posta adresi yazın; örneğin ad@ornek.com.",
+      "phoneInvalid": "Telefon numarasını en az 10 rakamla yazın.",
+      "ageGroupRequired": "Bir program seçin.",
+      "startRequired": "Bir başlangıç dönemi seçin.",
+      "topicRequired": "Bir konu seçin.",
+      "messageShort": "Mesajınız en az 10 karakter olsun.",
+      "messageLong": "Mesaj çok uzun; biraz kısaltabilir misiniz?",
+      "consentRequired": "Devam etmek için onay kutusunu işaretleyin.",
+      "summaryTitle": "Formda düzeltilmesi gereken {count} alan var.",
+      "rateLimited": "Çok sık deneme yapıldı. Lütfen bir dakika sonra tekrar deneyin.",
+      "server": "Bir şeyler ters gitti; bilgileriniz kaybolmadı. Lütfen tekrar deneyin.",
+      "network": "Bağlantı kurulamadı. İnternet bağlantınızı kontrol edip tekrar deneyin."
+    }
+  },
+  "enrolPage": {
+    "metaTitle": "Ön Kayıt",
+    "metaDescription": "İlke Anaokulu ön kayıt formu: dört kısa adımda bilgilerinizi bırakın, sizi arayıp okul gezisi için gün belirleyelim.",
+    "eyebrow": "Ön kayıt",
+    "title": "Dört kısa adımda ön kayıt.",
+    "intro": "Bu form bir taahhüt değil. Bilgilerinizi aldıktan sonra iki iş günü içinde sizi arıyor, okul gezisi için uygun bir gün buluyoruz.",
+    "asideTitle": "Sonrasında ne olur?",
+    "asideSteps": {
+      "call": "İki iş günü içinde sizi arıyoruz.",
+      "visit": "Okul gezisi için bir gün belirliyoruz.",
+      "meet": "Gezide öğretmenlerle tanışıyor, sorularınızı soruyorsunuz."
+    },
+    "form": {
+      "progressLabel": "Form adımları",
+      "stepOf": "Adım {n} / {total}",
+      "steps": {
+        "parent": "Veli bilgileri",
+        "child": "Yaş grubu",
+        "preference": "Tercihler",
+        "confirm": "Onay"
+      },
+      "parentName": "Adınız soyadınız",
+      "email": "E-posta",
+      "emailHint": "Onay ve gezi bilgisi bu adrese gelir.",
+      "phone": "Telefon",
+      "phoneHint": "Sizi bu numaradan arayacağız.",
+      "childAgeGroupLegend": "Çocuğunuz için hangi program?",
+      "preferredStartLegend": "Ne zaman başlamak istersiniz?",
+      "terms": {
+        "eylul-2026": "Eylül 2026",
+        "subat-2027": "Şubat 2027",
+        "yaz-2027": "Yaz 2027 (yalnızca Yaz Kampı)"
+      },
+      "message": "Eklemek istedikleriniz",
+      "messageHint": "Alerjiler, özel ihtiyaçlar ya da merak ettikleriniz.",
+      "summaryTitle": "Bilgilerinizi kontrol edin",
+      "edit": "Düzenle",
+      "consent": "Bilgilerimin ön kayıt görüşmesi için kullanılmasını ve bu amaçla benimle iletişime geçilmesini kabul ediyorum.",
+      "back": "Geri",
+      "next": "Devam",
+      "submit": "Ön kaydı gönder",
+      "sending": "Gönderiliyor…",
+      "empty": "—"
+    },
+    "success": {
+      "title": "Teşekkürler, ön kaydınız bize ulaştı.",
+      "text": "{name}, iki iş günü içinde {phone} numarasından sizi arayacağız. Bu arada aklınıza bir soru gelirse bize yazabilirsiniz.",
+      "summary": "Gönderdiğiniz bilgiler",
+      "demoNote": "Bu bir demo sitedir: form gerçekten gönderilmedi, yalnızca sunucu konsoluna maskelenmiş bir kayıt düştü.",
+      "again": "Yeni bir form doldurun",
+      "home": "Ana sayfaya dönün"
+    }
+  },
+  "contactPage": {
+    "metaTitle": "İletişim",
+    "metaDescription": "İlke Anaokulu'na ulaşın: adres, çalışma saatleri, okul gezisi talebi ve iletişim formu.",
+    "eyebrow": "İletişim",
+    "title": "Bize yazın, sizi okula davet edelim.",
+    "intro": "Okul gezisi, programlar ya da aklınızdaki herhangi bir soru için formu doldurun. Hafta içi bir iş günü içinde yanıtlıyoruz.",
+    "details": {
+      "label": "İletişim bilgileri",
+      "addressTitle": "Adres",
+      "hoursTitle": "Saatler",
+      "emailTitle": "E-posta",
+      "phoneTitle": "Telefon",
+      "whatsapp": "WhatsApp'tan yazın",
+      "whatsappNote": "Örnek bağlantı"
+    },
+    "mapTitle": "Okulun yaklaşık konumunu gösteren harita (örnek konum)",
+    "mapNote": "Harita örnek bir konum gösterir.",
+    "form": {
+      "title": "İletişim formu",
+      "name": "Adınız soyadınız",
+      "email": "E-posta",
+      "topicLegend": "Konu",
+      "topics": {
+        "tour": "Okul gezisi",
+        "general": "Genel soru",
+        "other": "Diğer"
+      },
+      "message": "Mesajınız",
+      "consent": "Bilgilerimin yalnızca bu mesaja yanıt vermek için kullanılmasını kabul ediyorum.",
+      "submit": "Mesajı gönder",
+      "sending": "Gönderiliyor…"
+    },
+    "success": {
+      "title": "Mesajınız bize ulaştı.",
+      "text": "Bir iş günü içinde {email} adresine yanıt vereceğiz.",
+      "demoNote": "Demo modu: mesaj e-posta olarak gönderilmedi, sunucu konsoluna maskelenmiş olarak yazıldı.",
+      "again": "Yeni bir mesaj yazın"
+    }
+  },
+  "notFound": {
+    "metaTitle": "Sayfa bulunamadı",
+    "eyebrow": "404",
+    "title": "Bu sayfa bahçeye kaçmış olmalı.",
+    "text": "Aradığınız sayfayı bulamadık. Adres değişmiş ya da yanlış yazılmış olabilir. Şuradan devam edebilirsiniz:",
+    "home": "Ana sayfa",
+    "programs": "Programlar",
+    "contact": "İletişim"
+  }
+}

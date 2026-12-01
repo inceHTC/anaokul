@@ -1,0 +1,522 @@
+{
+  "meta": {
+    "siteName": "İlke Preschool",
+    "titleTemplate": "%s · İlke Preschool",
+    "defaultTitle": "İlke Preschool · A play-based school for ages 2 to 6",
+    "description": "İlke Preschool runs a project-based, bilingual early years programme for children aged 24 to 72 months. Send an enrolment enquiry and we'll invite you for a visit."
+  },
+  "common": {
+    "skipToContent": "Skip to content",
+    "brandName": "İlke",
+    "brandSuffix": "Preschool",
+    "homeLabel": "İlke Preschool home"
+  },
+  "nav": {
+    "label": "Main menu",
+    "programs": "Programmes",
+    "approach": "Our Approach",
+    "team": "Team",
+    "gallery": "Gallery",
+    "blog": "Blog",
+    "contact": "Contact",
+    "enrol": "Enrol",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "locale": {
+    "label": "Language",
+    "switchTo": {
+      "tr": "Türkçe sürüme geç",
+      "en": "Switch to English"
+    },
+    "tr": "TR",
+    "en": "EN"
+  },
+  "gallery": {
+    "categories": {
+      "art": "Art studio",
+      "music": "Music",
+      "play": "Play",
+      "kitchen": "Kitchen",
+      "garden": "Garden",
+      "nature": "Nature"
+    }
+  },
+  "footer": {
+    "photoCredits": "Photos: Wikimedia Commons, openly licensed (CC BY, CC BY-SA, CC0). Authors:",
+    "tagline": "A small school where curiosity isn't rushed and every question is taken seriously.",
+    "visitTitle": "Visit us",
+    "address": "Örnek Mahallesi, Örnek Sokak No: 1, Istanbul",
+    "hoursTitle": "Hours",
+    "hours": "Weekdays 7:30–18:30",
+    "hoursNote": "School tours by appointment",
+    "contactTitle": "Get in touch",
+    "email": "merhaba@ornek.com",
+    "phone": "0 (5XX) XXX XX XX",
+    "sitemapTitle": "Pages",
+    "demoNote": "This site is a portfolio project. İlke Preschool is a fictional brand; its name, address and contact details are placeholders.",
+    "copyright": "© {year} İlke Preschool"
+  },
+  "home": {
+    "hero": {
+      "label": "Highlights",
+      "slides": {
+        "enrol": {
+          "eyebrow": "Enrolment for 2026–2027 is open",
+          "title": "A preschool for children who learn through play and aren't afraid to ask.",
+          "lead": "Project-based days for 24 to 72 months, classrooms where English arrives through play, and teachers who know every child by name.",
+          "primary": "Send an enquiry",
+          "secondary": "See the programmes",
+          "imageAlt": "Children sitting in a circle on a green rug, their hands meeting in the middle making peace signs.",
+          "slogan": "Little hands, big friendships."
+        },
+        "summer": {
+          "eyebrow": "Summer Camp · July–August",
+          "title": "Four weeks of sand, water and plenty of fresh air.",
+          "lead": "Our summer camp for ages 3 to 6 is open to children from other schools too. Each session runs for four weeks, and groups stay small.",
+          "primary": "Explore Summer Camp",
+          "imageAlt": "Two children in sun hats playing with buckets and spades in the sand by the water.",
+          "slogan": "Sandcastles, splashes and sunny laughter."
+        },
+        "visit": {
+          "eyebrow": "School tours · Every weekday",
+          "title": "See the studios, the garden and the classrooms for yourself.",
+          "lead": "A tour takes about 40 minutes. Bring your child along; the paints are ready for them too.",
+          "primary": "Ask about a tour",
+          "imageAlt": "A child, seen from behind, looking at number and alphabet posters on the wall.",
+          "slogan": "Where letters turn into games and numbers into songs."
+        }
+      },
+      "controls": {
+        "prev": "Previous slide",
+        "next": "Next slide",
+        "pause": "Pause slideshow",
+        "play": "Play slideshow",
+        "goTo": "Go to slide {n}",
+        "position": "{n} of {total}"
+      },
+      "factsLabel": "The school at a glance",
+      "facts": {
+        "class": {
+          "value": "14",
+          "label": "children per class at most"
+        },
+        "teachers": {
+          "value": "2",
+          "label": "teachers in every class"
+        },
+        "hours": {
+          "value": "7:30–18:30",
+          "label": "open on weekdays"
+        }
+      },
+      "illustrationAlt": "A small school with a red roof between green hills, a tree beside it and a kite flying in the sky."
+    },
+    "principles": {
+      "title": "Our three principles",
+      "intro": "İlke means \"principle\" in Turkish, and we chose the name on purpose. When we have a decision to make during the day, these are the three we check.",
+      "items": {
+        "play": {
+          "title": "Play comes first",
+          "text": "Counting, waiting your turn, standing up for an idea: they learn it all while playing. Table work stays short and waits until a child is ready."
+        },
+        "questions": {
+          "title": "Every question counts",
+          "text": "\"Why is snow white?\" can turn into a week-long project. The children decide which question to follow."
+        },
+        "family": {
+          "title": "On the same page as families",
+          "text": "Every Friday we send a photo summary of the week. Once a month you sit down with the teacher, face to face and unhurried."
+        }
+      },
+      "eyebrow": "Why İlke?"
+    },
+    "programs": {
+      "title": "Three programmes by age",
+      "intro": "Groups are set by age in months. Moving up depends on the child being ready, not on the calendar.",
+      "seasonal": "Seasonal",
+      "more": "Explore the {program} programme",
+      "all": "All programmes",
+      "eyebrow": "Our programmes"
+    },
+    "method": {
+      "title": "How a project begins",
+      "intro": "Our approach is project-based. A project runs for three to five weeks and always moves through the same four steps.",
+      "steps": {
+        "wonder": {
+          "title": "Wonder",
+          "text": "A snail in the garden, a rainy morning, a new book in the classroom. It usually starts by chance."
+        },
+        "question": {
+          "title": "Question",
+          "text": "The teacher gathers the children's questions and pins them to the wall. The class chooses which one to follow."
+        },
+        "explore": {
+          "title": "Explore",
+          "text": "Experiments, short trips, a parent visiting to talk about their job, notebooks full of drawings. Every child finds their own way in."
+        },
+        "share": {
+          "title": "Share",
+          "text": "Each project ends with a small exhibition. Families are invited, and the children do the explaining."
+        }
+      },
+      "language": "Part of every day happens in English. Not as a lesson, but through songs, games and routines like hand-washing and tidy-up time.",
+      "languageTitle": "Language programme",
+      "more": "Read about our approach",
+      "eyebrow": "Our approach"
+    },
+    "gallery": {
+      "title": "A week at school",
+      "intro": "From the art studio to the garden, the music corner to the kitchen: moments from a week in our classrooms.",
+      "label": "Activity photos",
+      "prev": "Previous photos",
+      "next": "Next photos",
+      "all": "See the full gallery",
+      "eyebrow": "Moments from school"
+    },
+    "testimonials": {
+      "title": "Notes from parents",
+      "intro": "A few replies to our Friday summaries, shared with permission.",
+      "eyebrow": "In parents' words"
+    },
+    "cta": {
+      "title": "Visit the school before you decide.",
+      "text": "We run tours every weekday by appointment. A tour takes about 40 minutes, and your child is welcome to come along.",
+      "primary": "Send an enquiry",
+      "secondary": "Ask about a tour"
+    },
+    "blog": {
+      "title": "Notes from the classroom",
+      "intro": "Short pieces written by our teachers.",
+      "all": "All posts",
+      "eyebrow": "From the blog"
+    }
+  },
+  "breadcrumb": {
+    "label": "Breadcrumb",
+    "home": "Home"
+  },
+  "programsPage": {
+    "metaTitle": "Programmes",
+    "metaDescription": "Playgroup for 24–36 months, Preschool for 36–72 months and Summer Camp for ages 3–6: compare our programmes, hours and class sizes.",
+    "eyebrow": "Programmes",
+    "title": "Every age has its own rhythm.",
+    "intro": "All three programmes share the same principles. What changes is the length of the day, the size of the group, and how much project work finds its way into play.",
+    "compareTitle": "Compare the programmes",
+    "compareIntro": "A quick overview. Each programme has the details on its own page.",
+    "compareCaption": "Comparison of programmes by age, hours, group size and language",
+    "rows": {
+      "age": "Age",
+      "hours": "Hours",
+      "group": "Group",
+      "teachers": "Teachers",
+      "english": "English",
+      "meals": "Meals",
+      "start": "Starts"
+    },
+    "detail": {
+      "factsLabel": "Programme details",
+      "facts": {
+        "age": "Age",
+        "hours": "Hours",
+        "group": "Group",
+        "teachers": "Teachers",
+        "start": "Starts"
+      },
+      "scheduleTitle": "What does a day look like?",
+      "scheduleIntro": "Times are flexible; if the children are deep in something, no bell rings.",
+      "outcomesTitle": "What changes over the year?",
+      "faqTitle": "Frequently asked questions",
+      "ctaTitle": "Send an enquiry for {program}.",
+      "ctaText": "Filling in the form doesn't commit you to anything. We'll call you and find a good day for a school tour.",
+      "ctaPrimary": "Send an enquiry",
+      "ctaSecondary": "Ask a question",
+      "otherTitle": "Other programmes"
+    }
+  },
+  "approachPage": {
+    "metaTitle": "Our Approach",
+    "metaDescription": "Project-based learning, bilingual days and regular contact with families: see how a project at İlke Preschool moves from a question to an exhibition.",
+    "eyebrow": "Our approach",
+    "title": "It starts with a question and ends with an exhibition.",
+    "intro": "Our programme is project-based. We don't choose the topics; we spend a few weeks exploring something the children are curious about, together. Letters, numbers and new words come in through that exploration, at the moment they are needed.",
+    "whyTitle": "Why projects?",
+    "whyText": {
+      "p1": "A four-year-old can focus for a surprisingly long time on something that interests them. Project-based learning takes that focus seriously: while looking for the answer to their own question, a child has to count, compare, draw and explain anyway.",
+      "p2": "The teacher's job is not to hand out answers but to make the enquiry possible: putting the right materials on the table, nudging the thinking forward with a question, and recording the children's ideas."
+    },
+    "caseTitle": "A sample project: How do snails sleep?",
+    "caseIntro": "A four-week project in the Preschool class last October. At each step, we wrote down what actually happened.",
+    "caseLabel": "In this project",
+    "steps": {
+      "wonder": {
+        "title": "Wonder",
+        "text": "The start is never planned. An object a child brings in, a discovery in the garden, a book. The teacher notices the moment and brings it back to the class.",
+        "example": "On a rainy morning someone found a snail stuck to the garden wall. By lunchtime, the talk was still all about snails."
+      },
+      "question": {
+        "title": "Question",
+        "text": "The children's questions are written down word for word and pinned to the wall. The class chooses together which one to follow.",
+        "example": "Eleven questions were collected. The vote went to \"How do snails sleep? Inside their shells?\""
+      },
+      "explore": {
+        "title": "Explore",
+        "text": "Observation, experiments, trips, talking to an expert. Each child finds their own way in: some draw, some measure, some build.",
+        "example": "Two snails stayed in the classroom for a week. The children drew what they did morning and afternoon, and a parent who is a biologist explained how snails hibernate."
+      },
+      "share": {
+        "title": "Share",
+        "text": "Each project ends with an exhibition. Families are invited, and the children do the explaining. Putting an exhibition together is part of the learning too.",
+        "example": "The exhibition had drawings, a \"snail sleep calendar\" and clay shells. The snails were ceremonially returned to the garden."
+      }
+    },
+    "languageTitle": "Language programme",
+    "languageText": "About two hours of each day happen in English. English isn't a separate lesson; it's the language the second teacher in the classroom speaks.",
+    "languagePoints": {
+      "routine": {
+        "title": "Through routines",
+        "text": "Hand-washing, tidying up, laying the table. Jobs repeated every day settle the words in naturally."
+      },
+      "play": {
+        "title": "Through play",
+        "text": "Songs, finger games, role play. Children join in before they understand, and understand by joining in."
+      },
+      "project": {
+        "title": "Inside the project",
+        "text": "Projects run in both languages. To learn the word \"snail\", it helps to be sitting next to one."
+      }
+    },
+    "teacherTitle": "The teacher's role",
+    "teacherPoints": {
+      "observe": {
+        "title": "Observes",
+        "text": "Who is interested in what, who is finding something hard; short notes are taken every day."
+      },
+      "prepare": {
+        "title": "Prepares the room",
+        "text": "When the right materials are on the table at the right moment, a child rarely needs directing."
+      },
+      "ask": {
+        "title": "Asks questions",
+        "text": "\"Why do you think so?\" and \"How could we find out?\" are more useful than an answer."
+      }
+    },
+    "familyTitle": "Keeping in touch with families",
+    "familyIntro": "So you never have to guess what your child's day was like.",
+    "familyPoints": {
+      "friday": {
+        "title": "Friday summary",
+        "text": "A short write-up with photos from the class project, every week."
+      },
+      "portfolio": {
+        "title": "Development folder",
+        "text": "A folder that fills up over the term with drawings, teacher notes and photos."
+      },
+      "meeting": {
+        "title": "Face-to-face meeting",
+        "text": "Once a month, a calm half hour with the teacher."
+      }
+    }
+  },
+  "teamPage": {
+    "metaTitle": "Team",
+    "metaDescription": "Meet the teachers, studio leads and kitchen team at İlke Preschool. Two teachers in every class, and a team that knows every child by name.",
+    "eyebrow": "Team",
+    "title": "People who know your child by name.",
+    "intro": "We are a small school, and we chose to be. The face at the door in the morning, the hands that cook lunch and the teacher who says goodbye in the evening are the same people every day.",
+    "factsLabel": "About the team",
+    "facts": {
+      "team": {
+        "value": "8",
+        "label": "people on the team"
+      },
+      "ratio": {
+        "value": "2",
+        "label": "teachers in every class"
+      },
+      "training": {
+        "value": "40 hrs",
+        "label": "of training a year, per person"
+      }
+    },
+    "since": "With us since {year}",
+    "listLabel": "Team members"
+  },
+  "galleryPage": {
+    "metaTitle": "Gallery",
+    "metaDescription": "Art studio, music, kitchen, garden and nature: photos from a week at İlke Preschool.",
+    "eyebrow": "Gallery",
+    "title": "A week at school, frame by frame.",
+    "intro": "Moments from our days, from the studio table to the sandpit in the garden. Pick a category or browse them all.",
+    "filterLabel": "Filter by category",
+    "all": "All",
+    "count": "{count} photos",
+    "open": "Enlarge: {alt}",
+    "lightbox": {
+      "label": "Photo viewer",
+      "close": "Close",
+      "prev": "Previous photo",
+      "next": "Next photo",
+      "position": "{n} of {total}",
+      "credit": "Photo: {author} · {licence}"
+    }
+  },
+  "blog": {
+    "tags": {
+      "uyum": "Settling in",
+      "aile": "Family",
+      "proje": "Projects",
+      "dil": "Language",
+      "beslenme": "Food",
+      "oyun": "Play",
+      "doga": "Nature"
+    },
+    "readingTime": "{minutes} min read"
+  },
+  "blogPage": {
+    "metaTitle": "Blog",
+    "metaDescription": "Short pieces from our teachers on settling in, bilingual days, projects and living with questions at home.",
+    "eyebrow": "Blog",
+    "title": "Notes from the classroom.",
+    "intro": "What our teachers see in class, the questions parents ask most, and what our projects leave behind. Short pieces for a quiet read.",
+    "filterLabel": "Filter by tag",
+    "all": "All",
+    "empty": "No posts with this tag yet.",
+    "pagination": {
+      "label": "Pages",
+      "prev": "Previous page",
+      "next": "Next page",
+      "page": "Page {n}"
+    }
+  },
+  "post": {
+    "back": "All posts",
+    "published": "Published",
+    "updated": "Updated",
+    "tagsLabel": "Tags",
+    "relatedTitle": "You might also like",
+    "fallbackNote": "This post hasn't been translated into English yet, so you're reading the Turkish original."
+  },
+  "forms": {
+    "required": "required",
+    "optional": "optional",
+    "honeypot": "Leave this field empty",
+    "errors": {
+      "nameShort": "Please enter at least two letters.",
+      "nameLong": "Names can be up to 80 characters.",
+      "emailInvalid": "Enter a valid email address, like name@example.com.",
+      "phoneInvalid": "Enter a phone number with at least 10 digits.",
+      "ageGroupRequired": "Choose a programme.",
+      "startRequired": "Choose a start term.",
+      "topicRequired": "Choose a topic.",
+      "messageShort": "Please write at least 10 characters.",
+      "messageLong": "That message is a little long; could you shorten it?",
+      "consentRequired": "Please tick the consent box to continue.",
+      "summaryTitle": "{count, plural, one {# field needs} other {# fields need}} fixing.",
+      "rateLimited": "Too many attempts. Please try again in a minute.",
+      "server": "Something went wrong, but your details are still here. Please try again.",
+      "network": "We couldn't connect. Check your internet connection and try again."
+    }
+  },
+  "enrolPage": {
+    "metaTitle": "Enrol",
+    "metaDescription": "İlke Preschool enrolment enquiry: leave your details in four short steps and we'll call to arrange a school tour.",
+    "eyebrow": "Enrolment",
+    "title": "Enquire in four short steps.",
+    "intro": "This form doesn't commit you to anything. Once we have your details, we'll call within two working days to find a good day for a school tour.",
+    "asideTitle": "What happens next?",
+    "asideSteps": {
+      "call": "We call you within two working days.",
+      "visit": "We arrange a day for a school tour.",
+      "meet": "You meet the teachers on the tour and ask your questions."
+    },
+    "form": {
+      "progressLabel": "Form steps",
+      "stepOf": "Step {n} of {total}",
+      "steps": {
+        "parent": "Your details",
+        "child": "Age group",
+        "preference": "Preferences",
+        "confirm": "Confirm"
+      },
+      "parentName": "Your full name",
+      "email": "Email",
+      "emailHint": "Your confirmation and tour details will go here.",
+      "phone": "Phone",
+      "phoneHint": "We'll call you on this number.",
+      "childAgeGroupLegend": "Which programme is your child for?",
+      "preferredStartLegend": "When would you like to start?",
+      "terms": {
+        "eylul-2026": "September 2026",
+        "subat-2027": "February 2027",
+        "yaz-2027": "Summer 2027 (Summer Camp only)"
+      },
+      "message": "Anything you'd like to add",
+      "messageHint": "Allergies, additional needs, or anything you're wondering about.",
+      "summaryTitle": "Check your details",
+      "edit": "Edit",
+      "consent": "I agree to my details being used for the enrolment conversation and to being contacted for that purpose.",
+      "back": "Back",
+      "next": "Continue",
+      "submit": "Send enquiry",
+      "sending": "Sending…",
+      "empty": "—"
+    },
+    "success": {
+      "title": "Thank you, we've received your enquiry.",
+      "text": "{name}, we'll call you on {phone} within two working days. If a question comes up in the meantime, feel free to write to us.",
+      "summary": "What you sent",
+      "demoNote": "This is a demo site: nothing was actually sent, only a masked record was written to the server console.",
+      "again": "Fill in another form",
+      "home": "Back to the homepage"
+    }
+  },
+  "contactPage": {
+    "metaTitle": "Contact",
+    "metaDescription": "Get in touch with İlke Preschool: address, opening hours, school tour requests and a contact form.",
+    "eyebrow": "Contact",
+    "title": "Write to us, and we'll invite you to the school.",
+    "intro": "Fill in the form for a school tour, programme questions or anything else on your mind. We reply within one working day.",
+    "details": {
+      "label": "Contact details",
+      "addressTitle": "Address",
+      "hoursTitle": "Hours",
+      "emailTitle": "Email",
+      "phoneTitle": "Phone",
+      "whatsapp": "Message us on WhatsApp",
+      "whatsappNote": "Placeholder link"
+    },
+    "mapTitle": "Map showing the school's approximate location (sample location)",
+    "mapNote": "The map shows a sample location.",
+    "form": {
+      "title": "Contact form",
+      "name": "Your full name",
+      "email": "Email",
+      "topicLegend": "Topic",
+      "topics": {
+        "tour": "School tour",
+        "general": "General question",
+        "other": "Something else"
+      },
+      "message": "Your message",
+      "consent": "I agree to my details being used only to reply to this message.",
+      "submit": "Send message",
+      "sending": "Sending…"
+    },
+    "success": {
+      "title": "Your message is on its way to us.",
+      "text": "We'll reply to {email} within one working day.",
+      "demoNote": "Demo mode: no email was sent; a masked entry was written to the server console.",
+      "again": "Write another message"
+    }
+  },
+  "notFound": {
+    "metaTitle": "Page not found",
+    "eyebrow": "404",
+    "title": "This page must have run off to the garden.",
+    "text": "We couldn't find the page you were looking for. The address may have changed or been mistyped. You can carry on from here:",
+    "home": "Home",
+    "programs": "Programmes",
+    "contact": "Contact"
+  }
+}

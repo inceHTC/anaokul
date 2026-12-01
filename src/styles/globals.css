@@ -1,0 +1,441 @@
+@import "tailwindcss";
+
+/*
+ * Palet logodan türetildi: "ilke" harflerinin renkleri (mor, turuncu,
+ * turkuaz, pembe-kırmızı), sarı yıldızlar ve "Anaokulu" tabelasının
+ * kahverengisi. Arayüzde yeşil kullanılmaz (logodaki yapraklar logoya ait).
+ */
+:root {
+  /* Harf renkleri: i · l · k · e */
+  --letter-i: #7535a1;
+  --letter-l: #fd9e01;
+  --letter-k: #03a7ad;
+  --letter-e: #e8355f;
+
+  /* Ana renk: "e" harfi ve kalp (pembe-kırmızı) */
+  --brand-50: #fff1f4;
+  --brand-100: #ffe1e9;
+  --brand-300: #ff8fab;
+  --brand-500: #e8355f;
+  --brand-700: #d81b52;
+  --brand-900: #a8123e;
+  /* Mor: "i" harfi (bağlantılar, koyu bantlar) */
+  --navy-900: #4b2170;
+  --navy-700: #7535a1;
+  --purple-50: #f4ecfa;
+  /* Sarı / turuncu: yıldızlar, "l" harfi, ev */
+  --sun-100: #fff4d6;
+  --sun-400: #fdba04;
+  --orange-50: #fff1d9;
+  --orange-500: #fd9e01;
+  /* Turkuaz: "k" harfi */
+  --sky-100: #e2f5f5;
+  --sky-300: #7fd3d6;
+  --teal-500: #03a7ad;
+  --teal-700: #01696d;
+  /* Metin: tabeladaki kahverengiden koyulaştırılmış */
+  --ink-900: #2b1a10;
+  --ink-600: #6b5444;
+  --wood: #662e06;
+
+  /* ─── Anlamsal token'lar ─── */
+  --bg: #fffaf2;
+  --surface: #ffffff;
+  --surface-alt: #fff2dc;
+  --ink: var(--ink-900);
+  --ink-muted: var(--ink-600);
+  --line: #f0e2cc;
+  --accent: var(--brand-700);
+  --accent-hover: var(--brand-900);
+  --accent-ink: #ffffff;
+  --accent-soft: var(--brand-50);
+  --link: var(--navy-700);
+  --focus: #1f5fb2;
+  --warm: var(--sun-400);
+  --band: var(--navy-900);
+  --band-ink: #ffffff;
+  --band-muted: #e6d7f2;
+
+  /* ─── İllüstrasyon: logodaki turuncu ev ─── */
+  --ill-sky: #dff3f4;
+  --ill-sun: #fdba04;
+  --ill-cloud: #ffffff;
+  --ill-hill-back: #fbe2b8;
+  --ill-hill-front: #f6c77e;
+  --ill-ground: #e9a24f;
+  --ill-wall: #fdf1d3;
+  --ill-roof: #fd9704;
+  --ill-window: #fdba04;
+  --ill-door: #7535a1;
+  --ill-trunk: #8a5a3b;
+  --ill-crown: #fe8aa5;
+  --ill-crown-2: #fdba04;
+  --ill-line: #2b1a10;
+  --ill-kite: #03a7ad;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-alt: var(--surface-alt);
+  --color-ink: var(--ink);
+  --color-ink-muted: var(--ink-muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-ink: var(--accent-ink);
+  --color-accent-soft: var(--accent-soft);
+  --color-link: var(--link);
+  --color-warm: var(--warm);
+  --color-band: var(--band);
+  --color-band-ink: var(--band-ink);
+  --color-band-muted: var(--band-muted);
+  --color-brand-50: var(--brand-50);
+  --color-brand-100: var(--brand-100);
+  --color-brand-300: var(--brand-300);
+  --color-brand-500: var(--brand-500);
+  --color-brand-700: var(--brand-700);
+  --color-brand-900: var(--brand-900);
+  --color-ink-900: var(--ink-900);
+  --color-ink-600: var(--ink-600);
+  --color-navy-700: var(--navy-700);
+  --color-navy-900: var(--navy-900);
+  --color-sun-100: var(--sun-100);
+  --color-sun-400: var(--sun-400);
+  --color-sky-100: var(--sky-100);
+  --color-sky-300: var(--sky-300);
+  --color-purple-50: var(--purple-50);
+  --color-orange-50: var(--orange-50);
+  --color-orange-500: var(--orange-500);
+  --color-teal-500: var(--teal-500);
+  --color-teal-700: var(--teal-700);
+  --color-wood: var(--wood);
+  --color-letter-i: var(--letter-i);
+  --color-letter-l: var(--letter-l);
+  --color-letter-k: var(--letter-k);
+  --color-letter-e: var(--letter-e);
+
+  --font-display: var(--font-fredoka), ui-rounded, system-ui, sans-serif;
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-script: var(--font-caveat), "Segoe Print", cursive;
+}
+
+/* ─── Taban ─────────────────────────────────────────────── */
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-padding-top: 6rem;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  text-rendering: optimizeLegibility;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+::selection {
+  background: var(--sun-400);
+  color: var(--ink-900);
+}
+
+/* ─── Küçük yardımcılar ─────────────────────────────────── */
+
+/* Hover'da soldan çizilen alt çizgi */
+.link-draw {
+  background-image: linear-gradient(currentColor, currentColor);
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+  background-size: 0% 2px;
+  transition: background-size 220ms ease;
+}
+.link-draw:hover,
+.link-draw[aria-current="page"],
+.group:hover .link-draw {
+  background-size: 100% 2px;
+}
+
+/* Basılınca hafifçe çöken buton */
+.btn-press {
+  transition:
+    transform 160ms ease,
+    background-color 160ms ease,
+    border-color 160ms ease,
+    color 160ms ease;
+}
+.btn-press:hover {
+  transform: translateY(-1px);
+}
+.btn-press:active {
+  transform: translateY(1px) scale(0.98);
+}
+
+/* Kart: hover'da 2px yükselir */
+.card-lift {
+  transition:
+    transform 200ms ease,
+    box-shadow 200ms ease;
+}
+.card-lift:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 30px -18px rgb(31 36 51 / 0.35);
+}
+
+/* Fotoğraf: çerçevesi içinde hafif yakınlaşır */
+.photo-zoom img {
+  transition: transform 500ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.photo-zoom:hover img {
+  transform: scale(1.03);
+}
+
+/* Yatay kaydırma şeridi: kaydırma çubuğu gizli, snap açık */
+.snap-row {
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  overscroll-behavior-x: contain;
+}
+.snap-row::-webkit-scrollbar {
+  display: none;
+}
+.snap-row > * {
+  scroll-snap-align: start;
+}
+
+/* ─── Giriş ve hareket ──────────────────────────────────── */
+
+/* Hero yüklenince bir kez yükselerek gelir */
+[data-enter] > * {
+  animation: rise 700ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  animation-delay: calc(var(--i, 0) * 90ms);
+}
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+}
+
+/* Slayt değişimi */
+/* Giden slayt hızla söner, gelen kısa bir gecikmeyle belirir:
+   iki başlık hiçbir an üst üste okunmaz. */
+.slide {
+  transition:
+    opacity 300ms ease 120ms,
+    visibility 0s linear 0s;
+}
+.slide[data-active="false"] {
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 160ms ease,
+    visibility 0s linear 160ms;
+}
+
+/* Gelen görsel, gidilen yönden kayarak ve hafif büyükten oturarak girer;
+   ekranda kaldığı sürece çok yavaş yakınlaşır (Ken Burns). */
+.slide[data-active="true"] .slide-visual {
+  animation: slide-in 750ms cubic-bezier(0.16, 0.84, 0.3, 1) both;
+}
+.slide[data-active="true"] .slide-visual img {
+  animation: ken-burns calc(var(--duration, 4500ms) + 1500ms) ease-out both;
+}
+@keyframes slide-in {
+  from {
+    transform: translateX(calc(var(--dir, 1) * 7%)) scale(1.06);
+    opacity: 0.35;
+  }
+}
+@keyframes ken-burns {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.07);
+  }
+}
+
+/* Görsel üzerindeki slogan, görsel oturduktan hemen sonra yükselir. */
+.slide[data-active="true"] .slide-slogan {
+  animation: rise-in 650ms cubic-bezier(0.2, 0.7, 0.2, 1) 380ms both;
+}
+
+/* Metin her geçişte yeniden, sırayla yükselir. Ad farklı ("rise-in"),
+   böylece slayt tekrar etkin olduğunda animasyon baştan oynar. */
+.slide[data-active="true"] [data-enter] > * {
+  animation: rise-in 620ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  animation-delay: calc(140ms + var(--i, 0) * 85ms);
+}
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+}
+
+/* Slayt ilerleme çubuğu */
+.progress-bar {
+  transform-origin: left;
+  animation: progress var(--duration, 7s) linear forwards;
+}
+.progress-bar[data-paused="true"] {
+  animation-play-state: paused;
+}
+@keyframes progress {
+  from {
+    transform: scaleX(0);
+  }
+}
+
+/* İllüstrasyon döngüleri */
+.ill-spin {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: spin 40s linear infinite;
+}
+.ill-drift {
+  animation: drift 12s ease-in-out infinite alternate;
+}
+.ill-drift-slow {
+  animation: drift 18s ease-in-out infinite alternate-reverse;
+}
+.ill-bob {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  animation: bob 4s ease-in-out infinite;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes drift {
+  to {
+    transform: translateX(26px);
+  }
+}
+@keyframes bob {
+  50% {
+    transform: translateY(-8px) rotate(-4deg);
+  }
+}
+
+/* Proje adımları: kendi bölümünde, görünür oldukça yerine oturur.
+   Desteklemeyen tarayıcıda içerik zaten görünür. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .step-reveal {
+      animation: rise linear both;
+      animation-timeline: view();
+      animation-range: entry 10% cover 30%;
+    }
+  }
+}
+
+/* ─── Oyunbaz yüzeyler ──────────────────────────────────── */
+
+/* Krem zemin üzerinde çok hafif el çizimi desen (yıldız, halka, kıvrım) */
+.bg-doodles {
+  background-color: var(--surface-alt);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' fill='none' stroke='%23f3e4c9' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M30 28l4 9 10 1-7 7 2 10-9-5-9 5 2-10-7-7 10-1z'/%3E%3Ccircle cx='160' cy='40' r='9'/%3E%3Cpath d='M120 120c8-10 18-10 26 0s18 10 26 0'/%3E%3Cpath d='M40 170c0-8 6-14 14-14s14 6 14 14'/%3E%3Cpath d='M180 160l8 8m0-8-8 8'/%3E%3Ccircle cx='90' cy='70' r='3' fill='%23f3e4c9'/%3E%3C/svg%3E");
+}
+
+/* Alt kenarı dalgalı (yarım daireler) bant. Rengi --scallop ile verilir. */
+.scallop-bottom {
+  --scallop: var(--surface-alt);
+  position: relative;
+}
+.scallop-bottom::after {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  bottom: -18px;
+  height: 18px;
+  background: radial-gradient(
+      circle 18px at 18px 0,
+      var(--scallop) 17.5px,
+      transparent 18.5px
+    )
+    0 0 / 36px 18px repeat-x;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Üst kenarı dalgalı bant (yarım daireler yukarı taşar) */
+.scallop-top {
+  --scallop: var(--surface-alt);
+  position: relative;
+}
+.scallop-top::before {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  top: -18px;
+  height: 18px;
+  background: radial-gradient(
+      circle 18px at 18px 18px,
+      var(--scallop) 17.5px,
+      transparent 18.5px
+    )
+    0 0 / 36px 18px repeat-x;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* El yazısı üst satır */
+.eyebrow-script {
+  font-family: var(--font-caveat), "Segoe Print", cursive;
+  font-weight: 700;
+  font-size: 1.35rem;
+  line-height: 1;
+  letter-spacing: 0;
+}
+@media (min-width: 640px) {
+  .eyebrow-script {
+    font-size: 1.6rem;
+  }
+}
+
+/* Native <dialog> mobil menü */
+dialog.mobile-nav::backdrop {
+  background: transparent;
+}
+dialog.mobile-nav[open] {
+  animation: nav-in 220ms ease-out;
+}
+@keyframes nav-in {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
