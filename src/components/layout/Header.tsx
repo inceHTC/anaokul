@@ -7,7 +7,9 @@ import { MobileNav } from "./MobileNav";
 import { NavLinks } from "./NavLinks";
 
 /**
- * Yüzen hap biçiminde header. Geniş ekranda logo menünün ortasında,
+ * Hap biçiminde header. Mobil/tablette sayfanın başında durur ve sayfayla
+ * birlikte kayar (saydam zemin içeriğin üstüne binmesin diye); geniş ekranda
+ * cam zeminle üstte sabit kalır. Geniş ekranda logo menünün ortasında,
  * bağlantılar iki yanında; dar ekranda logo solda, menü düğmesi sağda.
  */
 export function Header() {
@@ -25,8 +27,9 @@ export function Header() {
   );
 
   return (
-    <header className="sticky top-0 z-40 px-3 pt-3 sm:px-4">
-      <div className="mx-auto flex h-20 max-w-6xl items-center gap-4 rounded-full bg-surface/95 pr-3 pl-5 shadow-[0_14px_34px_-22px_rgba(43,26,16,0.45)] ring-1 ring-line backdrop-blur-md sm:h-[84px] sm:pr-4 sm:pl-7">
+    <header className="relative z-40 px-3 pt-3 sm:px-4 xl:sticky xl:top-0">
+      {/* Liquid Glass: saydam cam yüzey (bkz. .liquid-glass, globals.css) */}
+      <div className="liquid-glass mx-auto flex h-20 max-w-6xl items-center gap-4 rounded-full pr-3 pl-5 sm:h-[84px] sm:pr-4 sm:pl-7">
         <div className="xl:hidden">
           {homeLink("h-[60px] sm:h-[68px]", "100px")}
         </div>

@@ -2,6 +2,7 @@ import { useTranslations } from "next-intl";
 import { galleryPhotos } from "@content/gallery";
 import { Link } from "@/i18n/navigation";
 import { mainNav } from "@/lib/nav";
+import { HomeTopLink } from "./HomeTopLink";
 import { Logo } from "./Logo";
 
 export function Footer() {
@@ -12,7 +13,9 @@ export function Footer() {
     <footer className="mt-auto border-t border-line bg-surface-alt">
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-12">
         <div className="md:col-span-4">
-          <Logo alt={t("meta.siteName")} sizes="192px" className="h-32" />
+          <HomeTopLink>
+            <Logo alt={t("common.homeLabel")} sizes="192px" className="h-32" />
+          </HomeTopLink>
           <p className="mt-4 max-w-xs text-ink-muted">{t("footer.tagline")}</p>
         </div>
 
