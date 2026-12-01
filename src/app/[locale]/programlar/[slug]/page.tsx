@@ -70,7 +70,7 @@ export default function ProgramPage({ params }: Props) {
               src={photo.image}
               alt={photo.alt[locale]}
               fill
-              priority
+              preload
               placeholder="blur"
               sizes="(min-width: 1024px) 896px, 100vw"
               className="object-cover"

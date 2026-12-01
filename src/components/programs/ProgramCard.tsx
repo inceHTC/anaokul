@@ -42,7 +42,6 @@ export function ProgramCard({
           src={image}
           alt=""
           fill
-          placeholder="blur"
           sizes="(min-width: 1152px) 340px, (min-width: 768px) 30vw, 92vw"
           className="object-cover"
         />

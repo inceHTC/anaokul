@@ -2,7 +2,11 @@ import type { Metadata } from "next";
 import { Caveat, Fredoka, Inter } from "next/font/google";
 import { notFound } from "next/navigation";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
-import { getTranslations, setRequestLocale } from "next-intl/server";
+import {
+  getMessages,
+  getTranslations,
+  setRequestLocale,
+} from "next-intl/server";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
 import { routing } from "@/i18n/routing";
@@ -18,9 +22,11 @@ const fredoka = Fredoka({
 // El yazısı vurgular (üst satırlar). Caveat, Türkçe harfleri hazır glif olarak içerir.
 const caveat = Caveat({
   subsets: ["latin", "latin-ext"],
-  weight: ["600", "700"],
+  weight: "700",
   variable: "--font-caveat",
   display: "swap",
+  // Yalnızca dekoratif üst satırlarda; ilk çizimle yarışmasın diye ön yükleme yok.
+  preload: false,
 });
 
 const inter = Inter({
@@ -28,6 +34,29 @@ const inter = Inter({
   variable: "--font-inter",
   display: "swap",
 });
+
+// Tarayıcıya yalnızca istemci bileşenlerinin kullandığı çeviriler gider
+// (menü, dil seçici, formlar, galeri, blog listesi); geri kalanı sunucuda kalır.
+const CLIENT_NAMESPACES = [
+  "nav",
+  "locale",
+  "forms",
+  "enrolPage",
+  "contactPage",
+  "gallery",
+  "galleryPage",
+  "blog",
+  "blogPage",
+] as const;
+
+function pick<T extends Record<string, unknown>>(
+  obj: T,
+  keys: readonly string[],
+) {
+  return Object.fromEntries(
+    keys.filter((k) => k in obj).map((k) => [k, obj[k]]),
+  );
+}
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
@@ -66,6 +95,7 @@ export default async function LocaleLayout({
   setRequestLocale(locale);
 
   const t = await getTranslations("common");
+  const clientMessages = pick(await getMessages(), CLIENT_NAMESPACES);
 
   return (
     <html
@@ -73,7 +103,7 @@ export default async function LocaleLayout({
       className={`${fredoka.variable} ${caveat.variable} ${inter.variable} antialiased`}
     >
       <body className="flex min-h-dvh flex-col">
-        <NextIntlClientProvider>
+        <NextIntlClientProvider messages={clientMessages}>
           <a
             href="#main"
             className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-full focus:bg-ink focus:px-5 focus:py-3 focus:font-semibold focus:text-bg"

@@ -139,7 +139,7 @@ export default async function PostPage({ params }: Props) {
                 src={cover.image}
                 alt={cover.alt[locale]}
                 fill
-                priority
+                preload
                 placeholder="blur"
                 sizes="(min-width: 1024px) 976px, 100vw"
                 className="object-cover"

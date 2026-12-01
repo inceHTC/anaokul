@@ -77,7 +77,6 @@ export function Principles({ locale }: { locale: Locale }) {
                 src={photo.image}
                 alt={photo.alt[locale]}
                 fill
-                placeholder="blur"
                 sizes="(min-width: 1024px) 520px, 90vw"
                 className="object-cover"
               />

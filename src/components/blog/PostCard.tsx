@@ -30,7 +30,6 @@ export function PostCard({
           src={cover.image}
           alt=""
           fill
-          placeholder="blur"
           sizes={sizes}
           className="object-cover"
         />

@@ -4,7 +4,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { cn } from "@/lib/utils";
 
 // Her slaytın ekranda kalma süresi (otomatik geçiş).
-const DURATION_MS = 2000;
+const DURATION_MS = 3000;
 
 export type HeroSlide = {
   id: string;
@@ -55,7 +55,17 @@ export function HeroCarousel({
   const rootRef = useRef<HTMLElement>(null);
   const total = slides.length;
 
-  const playing = !userPaused && !hovered && !focusWithin && !reducedMotion;
+  // Parmakla kaydırma: yön ilk 10 px'de kilitlenir (yatay → slayt, dikey → sayfa).
+  const [dragX, setDragX] = useState(0);
+  const [touching, setTouching] = useState(false);
+  const touchRef = useRef<{ x: number; y: number; axis: "x" | "y" | null }>({
+    x: 0,
+    y: 0,
+    axis: null,
+  });
+
+  const playing =
+    !userPaused && !hovered && !focusWithin && !reducedMotion && !touching;
 
   // Kayma yönü: ileri (1) ya da geri (-1); CSS --dir ile okunur.
   const [direction, setDirection] = useState<1 | -1>(1);
@@ -81,6 +91,33 @@ export function HeroCarousel({
     const timer = window.setTimeout(() => go(index + 1), DURATION_MS);
     return () => window.clearTimeout(timer);
   }, [playing, index, go]);
+
+  const SWIPE_THRESHOLD = 50;
+
+  const onTouchStart = (e: React.TouchEvent) => {
+    const t = e.touches[0];
+    touchRef.current = { x: t.clientX, y: t.clientY, axis: null };
+    setTouching(true);
+  };
+
+  const onTouchMove = (e: React.TouchEvent) => {
+    const t = e.touches[0];
+    const dx = t.clientX - touchRef.current.x;
+    const dy = t.clientY - touchRef.current.y;
+    if (touchRef.current.axis === null && Math.hypot(dx, dy) > 10) {
+      touchRef.current.axis = Math.abs(dx) > Math.abs(dy) ? "x" : "y";
+    }
+    if (touchRef.current.axis === "x") setDragX(dx);
+  };
+
+  const onTouchEnd = () => {
+    if (touchRef.current.axis === "x" && Math.abs(dragX) > SWIPE_THRESHOLD) {
+      go(index + (dragX < 0 ? 1 : -1));
+    }
+    touchRef.current.axis = null;
+    setDragX(0);
+    setTouching(false);
+  };
 
   const onKeyDown = (e: React.KeyboardEvent) => {
     if (e.key === "ArrowRight") {
@@ -109,11 +146,18 @@ export function HeroCarousel({
     >
       <div
         aria-live={playing ? "off" : "polite"}
-        className="grid"
+        // touch-pan-y: dikey kaydırma tarayıcıda kalır, yatay hareket slayta gelir.
+        className="grid touch-pan-y"
+        data-dragging={dragX !== 0}
+        onTouchStart={onTouchStart}
+        onTouchMove={onTouchMove}
+        onTouchEnd={onTouchEnd}
+        onTouchCancel={onTouchEnd}
         style={
           {
             "--dir": direction,
             "--duration": `${DURATION_MS}ms`,
+            "--drag": `${dragX}px`,
           } as React.CSSProperties
         }
       >

@@ -81,7 +81,8 @@ function SlideImage({
         src={src}
         alt={alt}
         fill
-        priority={priority}
+        loading={priority ? "eager" : undefined}
+        fetchPriority={priority ? "high" : undefined}
         placeholder="blur"
         sizes="(min-width: 1152px) 1104px, 100vw"
         className="object-cover"
@@ -218,28 +219,28 @@ export function Hero() {
               className="mx-auto grid max-w-4xl gap-3 sm:grid-cols-3"
             >
               {factKeys.map((key, i) => (
+                // <dl> içinde yalnızca dt/dd çiftleri: ikon dd'nin içinde,
+                // mutlak konumlu; değer görsel olarak etiketin üstünde.
                 <div
                   key={key}
-                  className="flex items-center gap-4 rounded-3xl bg-surface px-5 py-4 ring-1 ring-line"
+                  className="relative flex min-h-20 flex-col-reverse justify-center rounded-3xl bg-surface py-4 pr-5 pl-[5.25rem] ring-1 ring-line"
                 >
-                  <span
-                    aria-hidden="true"
-                    className={cn(
-                      "flex size-12 shrink-0 items-center justify-center rounded-2xl font-display text-lg font-bold",
-                      letterTone(i).solid,
-                      letterTone(i).solidInk,
-                    )}
-                  >
-                    {["★", "♥", "☀"][i]}
-                  </span>
-                  <div className="flex flex-col-reverse">
-                    <dt className="text-sm leading-snug text-ink-muted">
-                      {t(`facts.${key}.label`)}
-                    </dt>
-                    <dd className="font-display text-2xl font-bold whitespace-nowrap">
-                      {t(`facts.${key}.value`)}
-                    </dd>
-                  </div>
+                  <dt className="text-sm leading-snug text-ink-muted">
+                    {t(`facts.${key}.label`)}
+                  </dt>
+                  <dd className="font-display text-2xl font-bold whitespace-nowrap">
+                    <span
+                      aria-hidden="true"
+                      className={cn(
+                        "absolute top-1/2 left-5 flex size-12 -translate-y-1/2 items-center justify-center rounded-2xl font-display text-lg font-bold",
+                        letterTone(i).solid,
+                        letterTone(i).solidInk,
+                      )}
+                    >
+                      {["★", "♥", "☀"][i]}
+                    </span>
+                    {t(`facts.${key}.value`)}
+                  </dd>
                 </div>
               ))}
             </dl>

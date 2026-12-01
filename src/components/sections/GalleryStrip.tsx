@@ -54,7 +54,6 @@ export function GalleryStrip({ locale }: { locale: Locale }) {
                     src={photo.image}
                     alt={photo.alt[locale]}
                     fill
-                    placeholder="blur"
                     sizes={
                       portrait
                         ? "(min-width: 640px) 288px, 224px"

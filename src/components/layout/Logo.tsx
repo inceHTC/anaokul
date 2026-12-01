@@ -22,7 +22,7 @@ export function Logo({
     <Image
       src={logo}
       alt={alt}
-      priority={priority}
+      loading={priority ? "eager" : undefined}
       sizes={sizes}
       className={cn("h-auto w-auto", className)}
     />
